@@ -69,7 +69,7 @@ footer{max-width:980px;margin:0 auto 40px;padding:0 24px;display:flex;justify-co
 <h1>하우스 오브 더 데드</h1>
 <p class="english">The House of the Dead</p>
 <div class="pills"><span>SEGA SATURN</span><span>Japan Rev A</span><span>v1.0</span><span>2026.12.01</span></div>
-<p class="lead">새턴판 《하우스 오브 더 데드》의 메뉴와 주요 그래픽, 대사 자막을 한국어로 즐길 수 있도록 제작한 비공식 팬 패치입니다.</p>
+<p class="lead">새턴판 《하우스 오브 더 데드》의 메뉴와 주요 그래픽을 한국어로 옮기고, <b>가로 한글 자막</b>과 <b>북미판에만 있던 디버그 모드</b>를 새로 구현한 비공식 팬 패치입니다.</p>
 <span class="state">v1.0 패치</span>
 <a class="action" href="#release">패치 다운로드 ↓</a>
 </header>
@@ -91,9 +91,14 @@ footer{max-width:980px;margin:0 auto 40px;padding:0 24px;display:flex;justify-co
 <figure class="catalogue-shot "><a href="../assets/images/house-of-the-dead/ko-final-chapter.png" target="_blank" rel="noopener noreferrer" aria-label="한국어판 게임 화면 3 확대"><img src="../assets/images/house-of-the-dead/ko-final-chapter.png" alt="최종장 제목 화면의 한국어 표기" loading="lazy" decoding="async"></a><figcaption><span class="num">03</span><span>최종장 제목 화면의 한국어 표기</span></figcaption></figure>
 </div><div class="catalogue-story"><p class="catalogue-kicker">원작 소개 · 게임 고유의 시스템</p><h3>저택을 돌파하는 아케이드 건 슈팅</h3><p class="catalogue-intro">의문의 저택에서 벌어지는 사건을 조사하는 요원들의 건 슈팅 액션. 구조와 분기 경로, 각 스테이지의 보스전이 특징입니다.</p><div class="catalogue-detail"><p><strong>분기 경로</strong>플레이 도중의 선택과 행동에 따라 이동 경로가 달라집니다.</p><p><strong>새턴판 모드</strong>아케이드 모드 외에도 새턴판의 추가 콘텐츠를 즐길 수 있습니다.</p></div></div></div><p class="catalogue-source">사진 자료: 한마루 한국어 패치 적용 화면 · 에뮬레이터 캡처</p></div></section>
 <hr class="sep">
+<section id="quality-of-life" class="section"><h2>★ 이번 패치에서 새로 구현한 것</h2>
+<div class="beta-note"><strong>가로 한글 자막</strong><p>일본어 세로 자막 대신 화면 아래에 가로 한글 자막이 나옵니다. 일본어 세로 자막에만 있던 대사 6개도 추가했습니다.</p></div>
+<div class="beta-note"><strong>디버그 모드 추가 — 북미판에만 있던 기능</strong><p>일본판에는 없는 디버그 모드를 넣었습니다. 챕터·데모 선택, 일반·무한 목숨, 피 색깔 변경이 가능합니다.</p></div>
+</section>
+<hr class="sep">
 <section id="features" class="section"><h2>한국어화 작업 범위</h2>
 <div class="scope">
-<article><strong>메뉴·시스템</strong><p>메뉴, 옵션, 캐릭터 선택, 일시 정지, 디버그와 랭킹 표기</p></article>
+<article><strong>메뉴·시스템</strong><p>메뉴, 옵션, 캐릭터 선택, 일시 정지, 랭킹 표기</p></article>
 <article><strong>게임 화면 그래픽</strong><p>미션, 지역 지도, 챕터 제목, 주요 HUD와 로딩 문구</p></article>
 <article><strong>대사 자막</strong><p>게임 중 대사를 화면 아래 가로 한글 자막으로 표시</p></article>
 </div></section>
@@ -116,7 +121,7 @@ footer{max-width:980px;margin:0 auto 40px;padding:0 24px;display:flex;justify-co
 <div class="hash-row"><label>Xdelta · SHA-256</label><code>78abc8abf4240dc69e02ea3714c9aef3e255549e646ff3e7b3849bbf4cfdaf6e</code></div>
 <div class="hash-row"><label>패치 후 Track 01 · SHA-256</label><code>0bfd20ff09b81be5f9701929abb592df62e08fdbe61bb900696b8f6a8ea2e282</code></div>
 </div>
-<details class="history"><summary>업데이트 기록</summary><article><span>v1.0 / 2026.12.01</span><h3>최초 배포 버전</h3></article></details>
+<details class="history"><summary>업데이트 기록</summary><article><span>v1.0 / 2026.12.01</span><h3>최초 배포 버전</h3><ul><li>가로 한글 자막 구현</li><li>북미판 전용이었던 디버그 모드 추가</li></ul></article></details>
 </section>
 <hr class="sep">
 <section id="install" class="section">
@@ -128,6 +133,14 @@ footer{max-width:980px;margin:0 auto 40px;padding:0 24px;display:flex;justify-co
 <li>원본 옆에 생성된 <code>House of the Dead, The (Korea) (1.0)</code> 폴더의 CUE를 실행합니다.</li>
 </ol>
 <p class="muted">원본 파일은 덮어쓰지 않습니다. 약 450MB 이상의 여유 공간이 필요합니다.</p>
+<h3>디버그 모드 사용 방법</h3>
+<ol class="steps">
+<li>모드 선택 화면에서 L → R → R → L → L → R을 누릅니다.</li>
+<li>확인음이 들리면 아케이드에 커서를 두고, L과 R을 누른 상태에서 START를 누릅니다.</li>
+<li>위아래 방향키로 항목을 선택하고, 좌우 방향키로 챕터와 목숨 설정을 변경합니다.</li>
+<li>X 버튼으로 피 색깔을 녹색·파랑·보라·빨강 순서로 변경합니다.</li>
+<li>‘시작’을 선택하고 START를 누릅니다.</li>
+</ol>
 <div class="beta-note"><strong>알려진 문제</strong><p>일부 대사는 자막이 나오지 않을 수 있습니다. 3장의 보안 카드 대사를 두 번째 들을 때 자막이 없었던 사례가 있습니다. 모델이 매우 많은 장면에서도 자막이 생략될 수 있습니다.</p><p>이전의 에뮬레이터 세이브스테이트 대신 처음부터 부팅해 주세요.</p></div>
 </section>
 <hr class="sep">
