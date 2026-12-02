@@ -4,7 +4,7 @@ Public release site for the Korean localization patch of **Metal Gear Solid: The
 
 - GitHub: `https://github.com/gagnonjung/patch_release`
 - GitHub Pages: `https://gagnonjung.github.io/patch_release/`
-- Current release: **v1.11**
+- Current release: **v1.12**
 
 ## Structure
 
@@ -19,19 +19,19 @@ Public release site for the Korean localization patch of **Metal Gear Solid: The
 
 ## Current release
 
-### Metal Gear Solid: The Twin Snakes Korean Patch v1.11
+### Metal Gear Solid: The Twin Snakes Korean Patch v1.12
 
 Release archive:
 
-`MGS_TTS_KO_v1.11_xdelta_windows.zip`
+`MGS_TTS_KO_v1.12_xdelta_windows.zip`
 
-- Size: `139,977,986 bytes / 133.49 MiB`
-- SHA-256: `36dba5eb935a7a8f6f5b9f5a95a5af3af6760bb0ec940e780e273b589c10a7da`
-- Download: `https://drive.google.com/file/d/1dI9TfL_eiRmlsL2ldWLu5zeGzXoQHkyO/view?usp=sharing`
+- Size: `139,063,490 bytes / 132.63 MiB`
+- SHA-256: `f6a38a8059305b6d1881b2f03aaa6312ab6f24d21f926d5cbb3fd2b4caa077cf`
+- Download: `https://hanmarus.tistory.com/162`
 
-v1.11 is a maintenance release that incorporates user-reported bug fixes after v1.1. It corrects text/display issues, speaker/register mismatches, and the ending message display issue while preserving the earlier Mission Log, Demo Theater, and stage stability work.
+v1.12 fixes a bug in the original game code (24px glyph renderer in `shared/mgso.rel`) that drew every other glyph with its pixel pairs swapped, making Korean (and Japanese) text in CODEC, cutscene subtitles and memory-card screens look broken. Only 4 bytes of code change; translation, font and graphics data are identical to v1.11. v1.11 introduced the text/display fixes, speaker/register corrections and the ending message display fix that remain included.
 
-**v1.11 is not an incremental patch for v1.1 or any earlier version.** Apply it directly to supported Japanese retail Disc 1 / Disc 2 images.
+**v1.12 is not an incremental patch for v1.1 or any earlier version.** Apply it directly to supported Japanese retail Disc 1 / Disc 2 images.
 
 ## Supported originals
 
