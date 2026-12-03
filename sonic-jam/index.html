@@ -3,50 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="소닉 잼 한국어화 작업 현황 · 배포 전 미리보기 · 한마루 한글화 작업소">
-<meta name="robots" content="index,follow">
-<title>소닉 잼 — 한국어화 프로젝트 미리보기 | HANMARU</title>
-<link rel="stylesheet" href="../assets/css/project-preview.css?v=20261101">
-<link rel="stylesheet" href="../assets/css/support-banner.css?v=20261010">
-<link rel="stylesheet" href="../assets/css/detail-cover.css?v=20261020-uniform">
+<meta name="description" content="소닉 잼 세가 새턴 일본판 한국어 패치 v1.0 정보와 적용 안내">
+<title>소닉 잼 — 세가 새턴 한국어 패치 v1.0</title>
+<style>
+:root{color-scheme:dark;--bg:#101520;--card:#1b2231;--surface:#131b2b;--line:#354058;--text:#edeff5;--sub:#bdc5d5;--accent:#e7b2bc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#1a2842 0,#111521 620px);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.75}
+a{color:inherit}nav{background:#181d2b;border-bottom:1px solid var(--line)}
+.nav-inner{max-width:980px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:13px;font-weight:800;letter-spacing:.08em;text-decoration:none}.brand span{color:#a2abc2;font-weight:400}
+.links{display:flex;align-items:center;flex-wrap:wrap;gap:18px}.links a{text-decoration:none;font-size:13px;color:#c4cbda}.links a:hover{color:#fff}
+.shell{max-width:980px;margin:28px auto 55px;background:var(--card);border:1px solid #42455e;border-radius:22px;overflow:hidden;box-shadow:0 20px 54px #0004}
+.hero-banner{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(260px,.88fr);gap:clamp(22px,4vw,48px);align-items:center;padding:clamp(26px,4.5vw,50px);min-height:390px;background:linear-gradient(125deg,#173052 0%,#20395f 57%,#1a2740 100%);border-bottom:1px solid #40608f}
+.hero-copy{min-width:0}.eyebrow{font-size:12px;line-height:1.5;font-weight:800;letter-spacing:.1em;color:#9cd0ff}.hero-copy h1{margin:12px 0 6px;font-size:clamp(32px,4vw,46px);letter-spacing:-.05em;line-height:1.2}.english{font-size:17px;line-height:1.45;color:#d2d5e0;margin:0 0 22px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 23px}.pills span{font-size:12px;color:#e1e3ee;background:#233a5c;border:1px solid #56779f;padding:5px 11px;border-radius:99px}
+.lead{font-size:15px;color:#e4e4ee;line-height:1.85;margin:0 0 22px}
+.state{display:inline-flex;align-items:center;gap:9px;background:#2e5b8e;border:1px solid #7fb2e6;color:#eaf5ff;border-radius:9px;padding:10px 15px;font-size:13px;font-weight:800}
+.state::before{content:"";width:8px;height:8px;border-radius:50%;background:#9cd0ff;box-shadow:0 0 9px #6eb4f2}
+.hero-preview{margin:0;min-width:0;display:flex;align-items:center;justify-content:center;align-self:stretch;padding:16px;border:1px solid #4a6384;background:#121724;border-radius:15px;box-shadow:0 12px 30px #0004}
+.hero-preview img{display:block;width:100%;height:auto;max-height:350px;object-fit:contain;image-rendering:auto}
+
+.body{padding:36px clamp(22px,5.5vw,62px) 48px}.sep{border:0;border-top:1px solid #3e465b;margin:33px 0}.section{margin:0 0 24px}.section h2{font-size:21px;line-height:1.3;margin:0 0 15px;letter-spacing:-.025em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.fact{border-bottom:1px solid #343e55;padding:12px 0;display:grid;grid-template-columns:106px minmax(0,1fr);gap:9px}.fact span{font-size:12px;color:#aab1c7}.fact strong{font-size:13px;font-weight:600;overflow-wrap:anywhere}
+.description{font-size:15px;color:#cbd1df;line-height:1.9;margin:0}
+.scope{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.scope article{min-width:0;background:#131a2b;border:1px solid #3f485e;border-radius:12px;padding:18px}.scope strong{font-size:15px;color:#e6f0fb}.scope p{font-size:13px;line-height:1.8;color:#bfcbdd;margin:10px 0 0}
+.muted{color:#b7bfd0;font-size:13px;line-height:1.85}
+.qa{padding:21px;border:1px solid #4c506b;border-radius:12px;background:#141c2c}.qa p{margin:0 0 12px;font-size:14px;color:#d4d7e3}.qa p:last-child{margin-bottom:0}.qa b{color:#9cd0ff}.qa p.test-env{color:#ff7272;font-weight:800}.qa p.test-env b{color:inherit}
+.pending{margin:13px 0 0;padding-left:21px;color:#c8cdda;font-size:13px;line-height:1.9}
+.hash{border:1px solid #404b65;border-radius:12px;background:#111a2a;padding:18px}.hash label{display:block;color:#9faed0;font-size:11px;letter-spacing:.06em}.hash code{display:block;font:12px/1.8 ui-monospace,Consolas,monospace;color:#eff3fb;overflow-wrap:anywhere;margin-top:4px}
+.download{padding:23px;background:#1f2f4c;border:1px solid #4d6a93;border-radius:13px}.download .release{font-size:12px;color:#9cd0ff;font-weight:800;letter-spacing:.07em}.download h3{font-size:20px;margin:9px 0}.download p{margin:10px 0 0;font-size:14px;color:#d5d9e7}.download .download-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:18px;padding:12px 20px;border-radius:10px;background:#9fd0ff;color:#0f2038;text-decoration:none;font-size:14px;font-weight:850;border:1px solid #c3e2ff;transition:background .2s ease,transform .2s ease}.download .download-link:hover{background:#cfe8ff;transform:translateY(-1px)}.download .download-link:focus-visible{outline:3px solid #fff;outline-offset:3px}.download .checksum{font-size:12px;line-height:1.8;color:#b8c5da;overflow-wrap:anywhere}
+.legal{background:#151c2b;border:1px solid #49536b;border-radius:12px;padding:21px}.legal ol{padding-left:23px;font-size:13px;display:grid;gap:12px;line-height:1.85}.legal li{padding-left:4px;overflow-wrap:anywhere}
+footer{max-width:980px;margin:0 auto 40px;padding:0 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#939fb7;font-size:12px}
+@media(max-width:760px){.hero-banner{grid-template-columns:minmax(0,1fr);min-height:0;gap:25px;padding:28px 22px}.hero-preview{width:min(100%,380px);margin:0 auto;align-self:auto;padding:14px}.hero-preview img{max-height:340px}.hero-copy h1{font-size:clamp(31px,8vw,40px)}}
+@media(max-width:680px){.shell{margin:0 auto 24px;border-left:0;border-right:0;border-radius:0}.body{padding:26px 22px 36px}.grid,.scope{grid-template-columns:1fr}.fact{grid-template-columns:106px minmax(0,1fr)}.nav-inner{justify-content:center}.links{justify-content:center;gap:12px}.legal{padding:16px}}
+.download .filename{margin:9px 0 12px;font-size:12px;line-height:1.7;color:#dce3f1;font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.patch-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:13px 0 4px}
+.patch-meta div{padding:10px 13px;border:1px solid #4b5570;border-radius:9px;background:#1c2538}
+.patch-meta span{display:block;color:#b7bfd0;font-size:11px}
+.patch-meta strong{font-size:13px}
+.release-hashes{margin-top:14px}
+.hash-row+.hash-row{padding-top:13px;margin-top:12px;border-top:1px solid #35415a}
+.steps{padding-left:23px;color:#d9dfe9;font-size:14px;line-height:1.95}
+.steps li{padding-left:4px;margin-bottom:6px}
+.steps code{font-size:12px;overflow-wrap:anywhere}
+.beta-note{margin-top:15px;padding:17px 19px;border:1px solid #4f6f99;border-radius:11px;background:#1b2a45;color:#dce0ed}
+.beta-note strong{color:#9cd0ff}
+.beta-note p{font-size:13px;margin:6px 0 0;line-height:1.8}
+@media(max-width:520px){.patch-meta{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="../assets/css/support-banner.css?v=20261010"><link rel="stylesheet" href="../assets/css/patch-history.css?v=20261011"><link rel="stylesheet" href="../assets/css/patch-warning.css?v=20261012"><link rel="stylesheet" href="../assets/css/detail-cover.css?v=20261020-uniform">
 <link rel="stylesheet" href="../assets/css/game-catalogue.css?v=20261028">
 <link rel="stylesheet" href="../assets/css/floating-toc.css?v=20261029-compact">
 <script src="../assets/js/floating-toc.js?v=20261029-compact" defer></script>
 <link rel="stylesheet" href="../assets/css/image-lightbox.css?v=20261028">
-<script src="../assets/js/image-lightbox.js?v=20261028" defer></script>
-<link rel="stylesheet" href="../assets/css/game-themes.css?v=20261101-preview">
+<script defer src="../assets/js/image-lightbox.js?v=20261028"></script>
+<link rel="stylesheet" href="../assets/css/game-themes.css?v=20261029-button-fix">
+<link rel="stylesheet" href="../assets/css/game-video.css?v=20261028">
+<script src="../assets/js/game-video.js?v=20261028" defer></script>
 </head>
-<body class="game-theme project-wip" data-game-theme="sonic-jam" style="--theme-base:#10213e;--theme-alt:#203f70;--theme-accent:#ffd75e;--theme-paper-accent:#2262a5;--theme-hero:rgba(17,37,68,.96)">
-<nav class="site-nav"><div class="nav-inner"><a class="brand" href="../index.html">HANMARU</a><div class="links"><a href="../index.html">전체 게임</a><a href="#game-spotlight">게임 소개</a><a href="#features">작업 내용</a><a href="#progress">진행 현황</a><a href="#download">배포 안내</a></div><a class="support-coffee" href="https://litt.ly/hanmaru" target="_blank" rel="noopener noreferrer" aria-label="커피 후원하기"><img src="https://www.owlstown.com/assets/icons/bmc-yellow-button-941f96a1.png" alt="" loading="eager"><span class="support-label">커피 후원</span></a></div></nav>
+<body class="game-theme" data-game-theme="sonic-jam" style="--theme-base:#10213e;--theme-alt:#203f70;--theme-accent:#ffd75e;--theme-paper-accent:#2262a5;--theme-hero:rgba(17,37,68,.96)">
+<nav><div class="nav-inner"><a class="brand" href="../index.html">HANMARU</a><div class="links"><a href="../index.html">전체 게임</a><a href="#game-spotlight">게임 소개</a><a href="#features">패치 내용</a><a href="#release">패치 안내</a></div><a class="support-coffee" href="https://litt.ly/hanmaru" target="_blank" rel="noopener noreferrer" aria-label="커피 후원하기"><img src="https://www.owlstown.com/assets/icons/bmc-yellow-button-941f96a1.png" alt="" loading="eager"><span class="support-label">커피 후원</span></a></div></nav>
 <main class="shell">
-<section class="hero-banner" aria-label="소닉 잼 한국어화 프로젝트 소개"><header class="hero-copy">
+<section class="hero-banner" aria-label="소닉 잼 한국어 패치 소개">
+<header class="hero-copy">
 <div class="eyebrow">SEGA SATURN · KOREAN LOCALIZATION</div>
-<h1>소닉 잼</h1><p class="english">Sonic Jam / ソニック ジャム</p>
-<div class="pills"><span>SEGA SATURN</span><span>일본판</span><span>제작 중</span><span>배포 전 미리보기</span></div>
-<p class="lead">메가 드라이브의 소닉 시리즈 네 작품과 3D 공간 소닉 월드를 한 장에 담은 기념작. 매뉴얼, 일러스트, 영상 등 풍부한 자료를 감상할 수 있습니다.</p>
-<span class="state">배포 전 · 매뉴얼·자료 이미지 및 영상 자막 검수</span>
-<a class="action" href="#progress">제작 현황 확인 ↓</a>
-</header><figure class="hero-preview detail-cover"><img src="https://images.launchbox-app.com/7c8aa92c-35c9-49fc-9a60-dc4ca611de1d.jpg" alt="소닉 잼 일본판 원작 패키지 이미지" loading="eager" referrerpolicy="no-referrer"></figure></section>
+<h1>소닉 잼</h1>
+<p class="english">Sonic Jam / ソニックジャム</p>
+<div class="pills"><span>SEGA SATURN</span><span>Japan · GS-9147</span><span>v1.0</span><span>2026.12.04</span></div>
+<p class="lead">《소닉 잼》의 소닉 월드 화면, 메뉴, 디지털 설명서를 한국어로 옮기고, <b>동영상 한글 자막</b>과 <b>소닉 1·2·3&amp;K·너클즈 일시정지 메뉴 한글화</b>를 새로 구현한 비공식 팬 패치입니다.</p>
+<span class="state">v1.0 패치</span>
+<a class="action" href="#release">패치 다운로드 ↓</a>
+</header>
+<figure class="hero-preview detail-cover"><img src="https://images.launchbox-app.com/7c8aa92c-35c9-49fc-9a60-dc4ca611de1d.jpg" alt="소닉 잼 일본판 원작 패키지 이미지" loading="eager" referrerpolicy="no-referrer"></figure>
+</section>
 <div class="body">
-<section id="game" class="section"><h2>게임 정보</h2><div class="grid"><div class="fact"><span>게임명</span><strong>소닉 잼</strong></div>
+<section id="game" class="section"><h2>게임 정보</h2>
+<div class="grid">
+<div class="fact"><span>게임명</span><strong>소닉 잼 / Sonic Jam</strong></div>
 <div class="fact"><span>플랫폼</span><strong>SEGA SATURN</strong></div>
 <div class="fact"><span>대상</span><strong>일본판 · GS-9147</strong></div>
 <div class="fact"><span>장르</span><strong>액션 게임 모음집</strong></div>
 <div class="fact"><span>원작 발매일</span><strong>1997.06.20 (일본)</strong></div>
-<div class="fact"><span>개발·발매</span><strong>Sonic Team · SEGA</strong></div></div><p class="muted">원작 정보: <a href="https://sonic.sega.jp/SonicChannel/gametitle/SonicJam.html" target="_blank" rel="noopener noreferrer">게임 정보</a> · 패키지 이미지: <a href="https://gamesdb.launchbox-app.com/games/images/10754-sonic-jam" target="_blank" rel="noopener noreferrer">LaunchBox Games Database</a></p></section>
+<div class="fact"><span>개발·발매</span><strong>Sonic Team · SEGA</strong></div>
+</div></section>
 <hr class="sep">
-<section id="game-spotlight" class="section game-catalogue"><h2>게임 카탈로그</h2><div class="catalogue-sheet"><div class="catalogue-ribbon"><span>GAME CATALOGUE · 작품 가이드</span><span class="catalogue-platform">SEGA SATURN · 1997</span></div><div class="catalogue-story"><p class="catalogue-kicker">원작 소개 · 게임 고유의 시스템</p><h3>소닉의 역사와 클래식 게임을 한곳에서</h3><p class="catalogue-intro">메가 드라이브의 소닉 시리즈 네 작품과 3D 공간 소닉 월드를 한 장에 담은 기념작. 매뉴얼, 일러스트, 영상 등 풍부한 자료를 감상할 수 있습니다.</p><div class="catalogue-detail"><p><strong>클래식 소닉 4작품</strong>소닉 1, 2, 3와 소닉 &amp; 너클즈를 수록하고 록온 조합도 지원합니다.</p>
-<p><strong>소닉 월드</strong>3D 공간을 돌아다니며 시리즈의 역사와 다양한 자료를 감상할 수 있습니다.</p></div></div><p class="catalogue-source">한국어 적용 스크린샷은 검수 자료가 준비된 후 추가합니다.</p></div></section>
+<section id="game-spotlight" class="section game-catalogue"><h2>게임 카탈로그</h2><div class="catalogue-sheet"><div class="catalogue-ribbon"><span>GAME CATALOGUE · 작품 가이드</span><span class="catalogue-platform">SEGA SATURN · 1997 · 액션 모음집</span></div><div class="catalogue-layout"><div class="catalogue-gallery"><figure class="catalogue-shot primary"><a href="../assets/images/sonic-jam/ko-world-area.png" target="_blank" rel="noopener noreferrer" aria-label="한국어판 게임 화면 1 확대"><img src="../assets/images/sonic-jam/ko-world-area.png" alt="소닉 월드의 한국어 지역 이름 표지" loading="lazy" decoding="async"></a><figcaption><span class="num">01</span><span>소닉 월드의 한국어 지역 이름 표지</span></figcaption></figure>
+<figure class="catalogue-shot"><a href="../assets/images/sonic-jam/ko-world-pause.png" target="_blank" rel="noopener noreferrer" aria-label="한국어판 게임 화면 2 확대"><img src="../assets/images/sonic-jam/ko-world-pause.png" alt="소닉 월드 일시정지 메뉴" loading="lazy" decoding="async"></a><figcaption><span class="num">02</span><span>소닉 월드 일시정지 메뉴</span></figcaption></figure>
+<figure class="catalogue-shot"><a href="../assets/images/sonic-jam/ko-sonic1-pause.png" target="_blank" rel="noopener noreferrer" aria-label="한국어판 게임 화면 3 확대"><img src="../assets/images/sonic-jam/ko-sonic1-pause.png" alt="소닉 1 일시정지 메뉴" loading="lazy" decoding="async"></a><figcaption><span class="num">03</span><span>소닉 1 일시정지 메뉴</span></figcaption></figure>
+<figure class="catalogue-shot"><a href="../assets/images/sonic-jam/ko-movie-subtitle.png" target="_blank" rel="noopener noreferrer" aria-label="한국어판 게임 화면 4 확대"><img src="../assets/images/sonic-jam/ko-movie-subtitle.png" alt="동영상 한글 자막" loading="lazy" decoding="async"></a><figcaption><span class="num">04</span><span>동영상 한글 자막</span></figcaption></figure>
+<figure class="catalogue-shot"><a href="../assets/images/sonic-jam/ko-manual.png" target="_blank" rel="noopener noreferrer" aria-label="한국어판 게임 화면 5 확대"><img src="../assets/images/sonic-jam/ko-manual.png" alt="한국어로 옮긴 디지털 설명서" loading="lazy" decoding="async"></a><figcaption><span class="num">05</span><span>한국어로 옮긴 디지털 설명서</span></figcaption></figure>
+</div><div class="catalogue-story"><p class="catalogue-kicker">원작 소개 · 게임 고유의 시스템</p><h3>소닉의 역사와 클래식 게임을 한곳에서</h3><p class="catalogue-intro">메가 드라이브의 소닉 시리즈 네 작품과 3D 공간 「소닉 월드」를 한 장에 담은 기념작. 설명서, 일러스트, 광고와 다양한 희귀 영상까지 풍부한 자료를 감상할 수 있습니다.</p><div class="catalogue-detail"><p><strong>클래식 소닉 4작품</strong>소닉 1, 2, 3, 소닉 &amp; 너클즈를 수록하고 록온 조합도 지원합니다.</p><p><strong>소닉 월드</strong>3D 공간을 돌아다니며 시리즈의 역사와 자료를 감상합니다. 최초의 3D 소닉으로 꼽히며, 여러 가지 비기가 숨어 있습니다.</p></div></div></div><p class="catalogue-source">사진 자료: 한마루 한국어 패치 적용 화면 · 에뮬레이터 캡처</p></div></section>
 <hr class="sep">
-<section id="features" class="section"><h2>한국어화 작업 내용</h2><div class="scope"><article><strong>디지털 매뉴얼</strong><p>수록작의 일본어 인쇄 문구를 한국어로 옮기고 원본 손글씨와 삽화를 보존합니다.</p></article>
-<article><strong>소닉 월드 자료</strong><p>캐릭터 소개, 몬스터 도감 등 자료 화면의 글자 크기와 정렬을 통일합니다.</p></article>
-<article><strong>영상 자막</strong><p>광고 및 영상의 한국어 자막과 발화 시점을 검수합니다.</p></article></div></section>
+<section id="quality-of-life" class="section"><h2>★ 이번 패치에서 새로 구현한 것</h2>
+<div class="beta-note"><strong>동영상 한글 자막</strong><p>게임 안의 홍보·소개 영상에 한글 자막을 넣었습니다. 영상 재생 코드에 자막 표시 기능을 새로 만들어 넣었습니다.</p></div>
+<div class="beta-note"><strong>소닉 1·2·3&amp;K·너클즈 인게임 일시정지 메뉴 한글화</strong><p>게임 속 소닉 시리즈의 일시정지 메뉴를 정지 / 계속하기 / 게임 재시작 / 게임 종료로 바꿨습니다.</p></div>
+<div class="beta-note"><strong>소닉 월드 한글화</strong><p>지역 이름 표지, 미션 목록·결과, 일시정지, 버튼 안내를 한국어로 바꿨습니다.</p></div>
+</section>
 <hr class="sep">
-<section id="progress" class="section"><h2>현재 진행 현황</h2><div class="qa"><p><b>작업 단계:</b> 매뉴얼·자료 이미지 및 영상 자막 검수</p><p><b>검수·제약:</b> 매뉴얼 디자인과 영상 자막의 문구·타이밍을 점검하며 플레이 검수를 준비하고 있습니다.</p></div><p class="muted">2026.11.27 기준 프로젝트 안내용 <strong>미리보기</strong>입니다. 실제 릴리스·전체 플레이 검수 완료를 의미하지 않습니다.</p></section>
 <hr class="sep">
-<section id="download" class="section"><h2>패치 배포 안내</h2><div class="unreleased"><strong>한글패치 배포 준비 중</strong><p>현재 공개 가능한 최종 패치 파일이나 다운로드 링크는 등록되지 않았습니다. 사용자 게임 검수와 패키징·배포 승인 이후 이 구역에 버전, 적용 방법, 파일 해시 및 다운로드 링크를 추가합니다.</p><span class="no-download" aria-label="아직 다운로드할 수 없습니다">다운로드 준비 중</span></div></section>
+<section id="features" class="section"><h2>한국어화 작업 범위</h2>
+<div class="scope">
+<article><strong>소닉 월드·메뉴</strong><p>소닉 월드 화면 문구, 메뉴·설정, 저장·불러오기·메모리 경고 화면</p></article>
+<article><strong>디지털 설명서·자료</strong><p>디지털 설명서 4권, 캐릭터 프로필·역사·도감 이미지</p></article>
+<article><strong>일시정지·자막</strong><p>소닉 1·2·3&amp;K·너클즈 일시정지 메뉴, 동영상 한글 자막</p></article>
+</div></section>
 <hr class="sep">
-<section id="notice" class="section"><h2>권리 및 이용 안내</h2><div class="legal"><p>본 페이지는 비상업적인 팬 한국어화 프로젝트의 제작 현황 안내입니다. 게임의 이미지·이름·원작 권리는 각 권리자에게 있습니다. 원본 게임 디스크·이미지·ROM은 제공하지 않으며, 향후 패치가 배포될 때에는 사이트의 파일 이용 및 재배포 안내가 적용됩니다. 이 페이지의 제작 중 설명을 배포 완료 또는 전체 플레이 검수 완료로 해석하지 마세요.</p></div></section>
+<section id="source" class="section"><h2>원본 이미지 기준</h2>
+<div class="hash"><label>원본 대상 파일 · Sonic Jam (J)</label><code>Sonic Jam (J).bin</code><label>원본 크기</label><code>634,821,264 bytes</code><label>원본 SHA-256</label><code>5d64733607c7b818c4306cadf37c168210ea5d0f9c4c0853037cd89ac1cc126e</code><label>원본 CUE SHA-256</label><code>09dc1820bfa4a2e41fb1fe8c75429a0261b32d3e53493fb6a3b51df33b0c3cc1</code></div>
+<p class="muted">BIN/CUE 덤프가 필요합니다. 이미 한국어화한 이미지에는 적용할 수 없습니다.</p></section>
+<hr class="sep">
+<section id="release" class="section">
+<h2>패치 안내</h2>
+<div class="download">
+<div class="release">v1.0 · 2026.12.04</div>
+<h3>소닉 잼 한국어 패치 v1.0</h3>
+<p class="filename">SonicJam_Korean_Patch_1.0.zip</p>
+<div class="patch-meta"><div><span>크기</span><strong>11,959,728 bytes</strong></div><div><span>형식</span><strong>Windows 자동 Xdelta · BIN/CUE</strong></div></div>
+<a class="download-link" href="https://hanmarus.tistory.com/167" target="_blank" rel="noopener noreferrer">티스토리에서 패치 v1.0 받기 ↗</a>
+</div>
+<div class="hash release-hashes">
+<div class="hash-row"><label>ZIP · SHA-256</label><code>4a3883bb00fb9e17da24edc75f17b33cae6d65d0b360bd4df1b21395c4ee19dc</code></div>
+<div class="hash-row"><label>Xdelta · SHA-256</label><code>188b4151d9369b55929c4f789ec571e8e6c174c44ca9c9b3fd61e61abdfcbe2b</code></div>
+<div class="hash-row"><label>패치 후 BIN · SHA-256</label><code>8d6ce06a53993b7979fb319617d4de0e1d2f4ecde314ab13598a54c68ffdfa41</code></div>
+</div>
+<details class="history"><summary>업데이트 기록</summary><article><span>v1.0 / 2026.12.04</span><h3>최초 배포 버전</h3><ul><li>동영상 한글 자막 구현</li><li>소닉 1·2·3&amp;K·너클즈 일시정지 메뉴 한글화</li><li>소닉 월드, 메뉴, 디지털 설명서 한국어화</li></ul></article></details>
+</section>
+<hr class="sep">
+<section id="install" class="section">
+<h2>패치 적용 방법</h2>
+<ol class="steps">
+<li>ZIP의 모든 파일을 별도 폴더에 압축 해제합니다.</li>
+<li>원본 일본판 <code>Sonic Jam (J).cue</code>와 <code>Sonic Jam (J).bin</code>을 한 폴더에 둡니다.</li>
+<li>원본 CUE 또는 BIN을 <code>00_APPLY_PATCH.cmd</code>에 끌어 놓거나, CMD를 실행해 파일을 선택합니다.</li>
+<li>원본 옆에 생성된 <code>Sonic Jam (Korea) (1.0)</code> 폴더의 CUE를 실행합니다.</li>
+</ol>
+<p class="muted">원본 파일은 덮어쓰지 않습니다. 약 650MB 이상의 여유 공간이 필요합니다.</p>
+<div class="beta-note"><strong>알려진 문제</strong><p>타이틀 메뉴의 GAME / SONIC WORLD, 갤러리의 GO BACK / GO NEXT 등 일부 영어 문구는 영어로 남겨 두었습니다.</p><p>이전의 에뮬레이터 세이브스테이트 대신 처음부터 부팅해 주세요.</p></div>
+</section>
+<hr class="sep">
+<section id="credits" class="section"><h2>제작</h2><div class="grid"><div class="fact"><span>한국어화</span><strong>한마루</strong></div><div class="fact"><span>기술 지원</span><strong>ChatGPT Codex / Claude Sonnet 5.5</strong></div></div></section>
+<hr class="sep">
+<section class="section patch-warning" id="patch-warning" role="note"><h2>경고</h2><p>본 한국어 패치의 임의 변조나 타기종으로의 포팅, 동의 없는 재배포는 허가하지 않습니다. 판매 또한 금지됩니다.</p></section>
+<hr class="sep">
+<section id="notice" class="section"><h2>파일 이용에 관한 권리 및 책임 고지</h2><div class="legal"><p><strong>파일 다운로드 전에 아래 사항을 반드시 확인 바랍니다.</strong></p><ol type="A">
+<li>원칙적으로, 해당 기종의 원본 디스크 또는 카트리지를 보유한 분이 개인적으로만 이용한다는 전제 하에 본 한글패치 파일을 다운로드할 수 있습니다.</li>
+<li>상기 A항 조건에 해당하지 않는 분이 본 한글패치 파일을 다운로드하여 이용할 경우에 발생하는 모든 책임은 이용 당사자에게 있으며, 패치 제작자는 어떠한 책임도 지지 않습니다.</li>
+<li>본 한글패치 파일 자체를 제작자의 허가 없이 타 사이트에 재배포하지 말아 주시고, 재배포를 원하실 경우 패치원본 게시물의 링크를 공유해 주시기 바랍니다.(아카이빙 포함)</li>
+<li>본 게시물의 본문 글 일부 또는 전체를 무단으로 옮겨 작성하지 말아 주시기 바랍니다. 단, 타 사이트에서 발췌하거나 인용한 문구에 대해서는 예외로 합니다.</li>
+<li>본 한글패치 파일을 이용하여 금전적 이득을 취하는 모든 행위를 일절 금합니다. 해당 행위로 발생하는 모든 책임은 이용 당사자에게 있으며, 패치 제작자는 어떠한 책임도 지지 않습니다.(패치 파일 자체 및 패치 롬 파일 판매, 패치 롬 카트리지 제작 및 판매, 웹하드 등 상업적 사이트 업로드, 토렌트 사이트 공유 등)</li>
+<li>상기 C·D·E항의 금지 행위가 적발된 경우, 또는 본 한글패치 파일 공유로 인해 원저작자 및 유통사, 기관의 요청이 있을 경우 예고 없이 게시물이 비공개 처리될 수 있으며, 향후 작업 예정인 작품의 한글패치 파일도 공유하지 않을 수 있습니다.</li>
+</ol></div></section>
 </div></main>
-<footer class="site-footer"><span>한마루 한글화 작업소 · 제작 중 프로젝트</span><a href="../index.html">전체 게임으로 돌아가기 ↑</a></footer>
+<footer><span>한마루 한글화 작업소</span><span>SONIC JAM / SEGA SATURN</span></footer>
 </body></html>
