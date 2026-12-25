@@ -48,6 +48,7 @@ a.game-card:hover{transform:translateY(-2px)}
 .platform-gc{background:var(--gc)}
 .platform-n64{background:var(--n64)}
 .platform-ps1{background:linear-gradient(90deg,#777d87,#505660)}
+.platform-sfc{background:linear-gradient(90deg,#8a7bb0,#4d4470)}
 .platform-saturn{background:linear-gradient(90deg,#4b61a3,#27335f)}
 .platform-wordmark{color:#fff;font:800 11px/1 Arial,sans-serif;letter-spacing:.04em}
 .thumb-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#111;padding:10px;display:grid;place-items:center}
