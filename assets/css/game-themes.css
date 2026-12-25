@@ -80,3 +80,4 @@ body.game-theme .catalogue-story h3{font-size:clamp(20px,2.1vw,26px)!important;l
  body.game-theme .catalogue-shot figcaption{font-size:10px}
 }
 @media print{body.game-theme{background:#fff!important}body.game-theme .shell{box-shadow:none!important;max-width:100%!important}}
+body.game-theme[data-game-theme="dbz-butouden"]{--theme-base:#241a10;--theme-alt:#3a2414;--theme-accent:#ffb347;--theme-paper-accent:#c8461e;--theme-hero:rgba(40,26,14,.95);}
