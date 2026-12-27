@@ -16,6 +16,7 @@ body.game-theme[data-game-theme="sonic-r"]{--theme-base:#13223a;--theme-alt:#243
 body.game-theme[data-game-theme="rent-a-hero"]{--theme-base:#2a2112;--theme-alt:#3f3018;--theme-accent:#f3cf5a;--theme-paper-accent:#9a7414;--theme-hero:rgba(46,36,18,.95);}
 body.game-theme[data-game-theme="kirby-3"]{--theme-base:#2a1726;--theme-alt:#3f2338;--theme-accent:#ffb3cf;--theme-paper-accent:#b04a78;--theme-hero:rgba(46,24,40,.95);}
 body.game-theme[data-game-theme="crayon-shinchan-2"]{--theme-base:#2b2410;--theme-alt:#40351a;--theme-accent:#ffd866;--theme-paper-accent:#c0702a;--theme-hero:rgba(48,38,18,.95);}
+body.game-theme[data-game-theme="densha-de-go"]{--theme-base:#10261c;--theme-alt:#1a3d2c;--theme-accent:#9ee6b0;--theme-paper-accent:#2f8a57;--theme-hero:rgba(18,44,32,.95);}
 body.game-theme[data-game-theme="chou-aniki"]{--theme-base:#1c1a30;--theme-alt:#342a4a;--theme-accent:#ffcc55;--theme-paper-accent:#a8701c;--theme-hero:rgba(32,27,52,.95);}
 body.game-theme[data-game-theme="ossu-karatebu"]{--theme-base:#1d1a22;--theme-alt:#3a2226;--theme-accent:#ff8a4c;--theme-paper-accent:#a8431c;--theme-hero:rgba(40,24,28,.95);}
 body.game-theme[data-game-theme="3x3-eyes"]{--theme-base:#24121a;--theme-alt:#3a1c24;--theme-accent:#ff9c8a;--theme-paper-accent:#b0463a;--theme-hero:rgba(40,18,26,.95);}
