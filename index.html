@@ -33,14 +33,6 @@
       </div>
 
       <div class="game-grid">
-        <a class="game-card" href="3x3-eyes-juuma-houkan/" aria-label="3x3 EYES 수마봉환 슈퍼 패미컴 한국어 패치 v0.8b 페이지">
-          <div class="platform-strip platform-sfc" aria-label="Super Famicom"><span class="platform-wordmark">SUPER FAMICOM</span></div>
-          <div class="thumb-frame">
-            <span class="new-release-tag">NEW</span>
-            <img src="assets/images/3x3eyes/card-cover.jpg" alt="3x3 EYES 수마봉환 슈퍼 패미컴 일본판 패키지" loading="lazy">
-          </div>
-          <div class="card-meta"><time datetime="2026-12-29">2026.12.29 · v0.8b 패치</time><time datetime="1995-12-22">원작 출시일 1995.12.22</time><h2>3x3 EYES 수마봉환</h2></div>
-        </a>
         <a class="game-card" href="crayon-shinchan-2/" aria-label="짱구는 못말려 2 대마왕의 역습 한국어 패치 v0.8b 페이지">
           <div class="platform-strip platform-sfc" aria-label="Super Famicom"><span class="platform-wordmark">SUPER FAMICOM</span></div>
           <div class="thumb-frame">
@@ -252,6 +244,14 @@
         <p>미리보기 페이지 · 패치 파일 미배포</p>
       </div>
       <div class="game-grid">
+        <a class="game-card" id="card-3x3eyes" href="3x3-eyes-juuma-houkan/" aria-label="3x3 EYES 수마봉환 슈퍼 패미컴 한국어 패치 v0.8b 페이지">
+          <div class="platform-strip platform-sfc" aria-label="Super Famicom"><span class="platform-wordmark">SUPER FAMICOM</span></div>
+          <div class="thumb-frame">
+            <span class="new-release-tag is-preview">WIP</span>
+            <img src="assets/images/3x3eyes/card-cover.jpg" alt="3x3 EYES 수마봉환 슈퍼 패미컴 일본판 패키지" loading="lazy">
+          </div>
+          <div class="card-meta"><time datetime="2026-12-29">2026.12.29 공개 예정</time><time datetime="1995-12-22">원작 출시일 1995.12.22</time><h2>3x3 EYES 수마봉환</h2></div>
+        </a>
         <a class="game-card" id="card-rentahero" href="rentahero/" aria-label="렌타 히어로 메가 드라이브 한국어 패치 v0.8b 페이지">
           <div class="platform-strip platform-md" aria-label="Sega Mega Drive"><span class="platform-wordmark">MEGA DRIVE</span></div>
           <div class="thumb-frame">
@@ -301,5 +301,6 @@
     <span>한마루 한글화 작업소</span>
   </footer>
   <script>(function(){var open=Date.parse('2026-12-30T09:00:00+09:00');function check(){var left=open-Date.now();if(left>0){setTimeout(check,Math.min(left,30000));return}var card=document.getElementById('card-rentahero'),tag=card.querySelector('.new-release-tag'),time=card.querySelector('time');tag.className='new-release-tag';tag.textContent='NEW';time.textContent='2026.12.30 · v0.8b 패치';document.querySelector('.game-grid').prepend(card)}check()})();</script>
+  <script>(function(){var open=Date.parse('2026-12-29T09:00:00+09:00');function check(){var left=open-Date.now();if(left>0){setTimeout(check,Math.min(left,30000));return}var card=document.getElementById('card-3x3eyes'),tag=card.querySelector('.new-release-tag');tag.className='new-release-tag';tag.textContent='NEW';card.querySelector('time').textContent='2026.12.29 · v0.8b 패치';document.querySelector('.game-grid').prepend(card)}check()})();</script>
 </body>
 </html>
