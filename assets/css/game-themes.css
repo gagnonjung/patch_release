@@ -13,6 +13,7 @@ body.game-theme[data-game-theme="jojo"]{--theme-base:#171326;--theme-alt:#2a1b3f
 body.game-theme[data-game-theme="ninpen-manmaru"]{--theme-base:#10253a;--theme-alt:#163951;--theme-accent:#7ccef6;--theme-paper-accent:#217a99;--theme-hero:rgba(16,42,62,.95);}
 body.game-theme[data-game-theme="sakura-taisen"]{--theme-base:#28181e;--theme-alt:#3e2732;--theme-accent:#f5b9c5;--theme-paper-accent:#ae5a73;--theme-hero:rgba(49,26,39,.96);}
 body.game-theme[data-game-theme="sonic-r"]{--theme-base:#13223a;--theme-alt:#243e56;--theme-accent:#ffcf60;--theme-paper-accent:#d08d38;--theme-hero:rgba(21,40,63,.94);}
+body.game-theme[data-game-theme="rent-a-hero"]{--theme-base:#2a2112;--theme-alt:#3f3018;--theme-accent:#f3cf5a;--theme-paper-accent:#9a7414;--theme-hero:rgba(46,36,18,.95);}
 body.game-theme[data-game-theme="kirby-3"]{--theme-base:#2a1726;--theme-alt:#3f2338;--theme-accent:#ffb3cf;--theme-paper-accent:#b04a78;--theme-hero:rgba(46,24,40,.95);}
 body.game-theme[data-game-theme="crayon-shinchan-2"]{--theme-base:#2b2410;--theme-alt:#40351a;--theme-accent:#ffd866;--theme-paper-accent:#c0702a;--theme-hero:rgba(48,38,18,.95);}
 body.game-theme[data-game-theme="chou-aniki"]{--theme-base:#1c1a30;--theme-alt:#342a4a;--theme-accent:#ffcc55;--theme-paper-accent:#a8701c;--theme-hero:rgba(32,27,52,.95);}
