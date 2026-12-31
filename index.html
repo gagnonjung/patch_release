@@ -283,6 +283,14 @@
         <p>미리보기 페이지 · 패치 파일 미배포</p>
       </div>
       <div class="game-grid">
+        <a class="game-card" id="card-rockman-forte" href="rockman-forte/" aria-label="록맨 &amp; 포르테 슈퍼 패미컴 한국어 패치 v0.8b 페이지">
+          <div class="platform-strip platform-sfc" aria-label="Super Famicom"><span class="platform-wordmark">SUPER FAMICOM</span></div>
+          <div class="thumb-frame">
+            <span class="new-release-tag is-preview">WIP</span>
+            <img src="assets/images/rockman-forte/card-cover.jpg" alt="록맨 &amp; 포르테 슈퍼 패미컴 일본판 패키지" loading="lazy">
+          </div>
+          <div class="card-meta"><time datetime="2027-01-02">2027.01.02 공개 예정</time><time datetime="1998-04-24">원작 출시일 1998.04.24</time><h2>록맨 &amp; 포르테</h2></div>
+        </a>
         <a class="game-card" id="card-persona2-ep" href="persona-2-eternal-punishment/" aria-label="페르소나 2 벌 한국어 패치 v0.5b 베타 페이지">
           <div class="platform-strip platform-ps1" aria-label="Sony PlayStation"><img src="assets/images/platform-ps1.png" alt="" aria-hidden="true"></div>
           <div class="thumb-frame">
@@ -314,5 +322,17 @@
   <footer class="site-footer">
     <span>한마루 한글화 작업소</span>
   </footer>
+  <script>
+    /* 록맨 & 포르테: 2027-01-02 09:00(KST) 티스토리 공개 시각이 되면 WIP에서 NEW로 옮긴다 */
+    (function () {
+      var card = document.getElementById('card-rockman-forte');
+      if (!card || Date.now() < Date.parse('2027-01-02T09:00:00+09:00')) return;
+      var tag = card.querySelector('.new-release-tag');
+      tag.textContent = 'NEW'; tag.classList.remove('is-preview');
+      card.querySelector('.card-meta time').textContent = '2027.01.02 · v0.8b 패치';
+      var grid = document.querySelector('.game-grid');
+      grid.insertBefore(card, grid.firstChild);
+    })();
+  </script>
 </body>
 </html>
