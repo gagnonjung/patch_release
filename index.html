@@ -33,6 +33,14 @@
       </div>
 
       <div class="game-grid">
+        <a class="game-card" id="card-story-of-door" href="story-of-door/" aria-label="도어 정령왕기전 세가 새턴 한국어 패치 v0.8b 페이지">
+          <div class="platform-strip platform-saturn" aria-label="Sega Saturn"><span class="saturn-logo saturn-logo-strip" aria-hidden="true"></span></div>
+          <div class="thumb-frame">
+            <span class="new-release-tag">NEW</span>
+            <img src="assets/images/thor/ko-title.png" alt="도어 정령왕기전 한글 타이틀 화면" loading="lazy">
+          </div>
+          <div class="card-meta"><time datetime="2027-01-02">2027.01.02 · v0.8b 패치</time><time datetime="1996-04-26">원작 출시일 1996.04.26</time><h2>도어 ~정령왕기전~</h2></div>
+        </a>
         <a class="game-card" id="card-persona2-ep" href="persona-2-eternal-punishment/" aria-label="페르소나 2 벌 한국어 패치 v0.5b 베타 페이지">
           <div class="platform-strip platform-ps1" aria-label="Sony PlayStation"><img src="assets/images/platform-ps1.png" alt="" aria-hidden="true"></div>
           <div class="thumb-frame">
@@ -331,7 +339,7 @@
       tag.textContent = 'NEW'; tag.classList.remove('is-preview');
       card.querySelector('.card-meta time').textContent = '2027.01.01 · v0.8b 패치';
       var grid = document.querySelector('.game-grid');
-      grid.insertBefore(card, grid.firstChild);
+      grid.insertBefore(card, document.getElementById('card-story-of-door').nextSibling);
     })();
   </script>
 </body>
